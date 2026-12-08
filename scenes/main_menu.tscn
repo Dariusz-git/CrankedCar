@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dq3o2dpqgrsmi"]
+
+[ext_resource type="Script" uid="uid://d2ue6a7fqt0ee" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="FontFile" uid="uid://8ypomlth0cj4" path="res://GrapeSoda.ttf" id="1_l6cm7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dis55"]
+bg_color = Color(0.9481674, 0.940757, 0.9426015, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6cm7"]
+bg_color = Color(0.4609375, 0.4609375, 0.4609375, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0.03529412, 0.007843138, 0.007843138, 1)
+shadow_size = 6
+
+[node name="MainMenu" type="Control" unique_id=631005631]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1788913308]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -238.0
+offset_top = -139.0
+offset_right = 243.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 24
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1341760570]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+text = "Start game"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=795853757]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+text = "Options"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=223376180]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dis55")
+theme_override_styles/hover = SubResource("StyleBoxFlat_l6cm7")
+text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=1770830983]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.120000005
+anchor_right = 0.5
+anchor_bottom = 0.120000005
+offset_left = -112.5
+offset_top = -43.760002
+offset_right = 112.5
+offset_bottom = 43.239998
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0.078431375, 0.06666667, 0.06666667, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 110
+text = "Cranked Car"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_quit_pressed"]

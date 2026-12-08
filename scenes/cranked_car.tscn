@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dw5ve03iyxivn"]
+
+[ext_resource type="Texture2D" uid="uid://c5lphvphl3igb" path="res://sprites/1pxart.png" id="1_6afwg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dis55"]
+radius = 8.0
+
+[node name="CrankedCar" type="Node2D" unique_id=1916698963]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1504016581]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1565629622]
+position = Vector2(0, -8)
+shape = SubResource("CircleShape2D_dis55")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=3106881]
+
+[node name="1Pxart" type="Sprite2D" parent="CharacterBody2D/Sprite2D" unique_id=1311701941]
+texture_filter = 1
+position = Vector2(0, -8)
+texture = ExtResource("1_6afwg")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=388852652]
+zoom = Vector2(3, 3)
