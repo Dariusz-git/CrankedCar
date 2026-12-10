@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cfmecqmjh7tul"]
+
+[ext_resource type="Texture2D" uid="uid://cx7dxbongultk" path="res://sprites/spiral.png" id="1_2vpvq"]
+[ext_resource type="Script" uid="uid://chobfqfcwuhdg" path="res://scripts/SpinnerRotacja.gd" id="2_e6rnh"]
+
+[node name="Spiral" type="Node2D" unique_id=893286012]
+script = ExtResource("2_e6rnh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=626558664]
+texture = ExtResource("1_2vpvq")

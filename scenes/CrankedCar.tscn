@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bmcjbgls2ss2g"]
+
+[ext_resource type="Texture2D" uid="uid://d3e8xs5ywemd4" path="res://sprites/Vehicle-0005.png" id="1_hau7g"]
+[ext_resource type="Script" uid="uid://bcmtxrgjcjtd2" path="res://scripts/camera_2d.gd" id="2_t4xyj"]
+[ext_resource type="Texture2D" uid="uid://bprtdirs0kemu" path="res://sprites/kitchenfloor.png" id="3_84vcw"]
+[ext_resource type="Shader" uid="uid://crc8qch17mkin" path="res://shaders/kitchen.gdshader" id="3_sdiyb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dis55"]
+radius = 15.0
+height = 46.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4bwh8"]
+shader = ExtResource("3_sdiyb")
+
+[node name="CrankedCar" type="Node2D" unique_id=1507460924]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=43823625]
+position = Vector2(592, 524)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1955141469]
+shape = SubResource("CapsuleShape2D_dis55")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=155812609]
+z_index = 10
+texture = ExtResource("1_hau7g")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1387798625]
+position = Vector2(576, 323)
+script = ExtResource("2_t4xyj")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=654620170]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_4bwh8")
+offset_left = -69.0
+offset_top = -207.99998
+offset_right = 611.0
+offset_bottom = 470.0
+scale = Vector2(1.8877968, 1.5818156)
+texture = ExtResource("3_84vcw")
+stretch_mode = 3
